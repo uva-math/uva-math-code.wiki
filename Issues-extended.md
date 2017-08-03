@@ -14,7 +14,14 @@ This wiki is aimed to better organize open issues: there are tasks for some day,
 - collect and put somewhere information on undergraduate research opportunities
 - implement SSL (via cloudfront?)
 - Move content from various PDF forms onto web (long task)
+- Make a new special department calendar to display events other than seminars (like tea times)
 
 ## Tasks which may be not needed
 
 - Add per-letter alphabetic listing of people
+- Possibly implement a full text search on the math website using jekyll and plugins
+- Figure out how the math-help@ email works and maybe optimize
+- Possibly Integrate AWM and Math tutoring webpages into the new website
+- Sign-up forms on website (to mailing lists etc.)
+- Add calendaring feature to book our internal rooms at Kerchof
+- Possibly implement comments feature
