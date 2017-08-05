@@ -14,6 +14,7 @@ This wiki is aimed to better organize open issues: there are tasks for some day,
 - collect and put somewhere information on undergraduate research opportunities
 - Move content from various PDF forms onto web (long task)
 - Make a new special department calendar to display events other than seminars (like tea times)
+- How to implement SSL: we have nginx and it can serve SSL'ed context but the one it's asking is not SSL'ed. This is only good to anonymize users?
 
 ## Tasks which may be not needed
 
