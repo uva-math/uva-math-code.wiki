@@ -12,7 +12,6 @@ This wiki is aimed to better organize open issues: there are tasks for some day,
 
 - collect and put somewhere information on reading seminars
 - collect and put somewhere information on undergraduate research opportunities
-- implement SSL (via cloudfront?)
 - Move content from various PDF forms onto web (long task)
 - Make a new special department calendar to display events other than seminars (like tea times)
 
