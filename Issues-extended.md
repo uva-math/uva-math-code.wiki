@@ -7,6 +7,7 @@ This wiki is aimed to better organize open issues: there are tasks for some day,
 - seminars.yml - regular meeting times, and seminar organizers
 - each year create new archive seminar pages
 - Lou's list and SIS listing of courses being offered. This needs to be checked, and the term name should be updated once a semester
+- there are some pages which need to be updated year to year, like contacts in UG, teaching info in G, and some more. Hope this does not get out of hand
 
 ## Tasks for some day
 
