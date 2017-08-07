@@ -24,4 +24,5 @@ This wiki is aimed to better organize open issues: there are tasks for some day,
 - Possibly Integrate AWM and Math tutoring webpages into the new website
 - Sign-up forms on website (to mailing lists etc.)
 - Add calendaring feature to book our internal rooms at Kerchof
-- Possibly implement comments feature
+- Possibly implement comments feature for some pages
+- Add (and popularize) proposed grad courses like in the old DGS page?
